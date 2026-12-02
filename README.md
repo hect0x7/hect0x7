@@ -21,6 +21,18 @@
 <br/>
 
 <div align="center">
+  <a href="https://github.com/hect0x7/hect0x7">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hect0x7/hect0x7/output/profile/stats-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hect0x7/hect0x7/output/profile/stats-light.svg">
+      <img alt="hect0x7's GitHub stats" src="https://raw.githubusercontent.com/hect0x7/hect0x7/output/profile/stats-light.svg">
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hect0x7/hect0x7/output/profile/profile-3d-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hect0x7/hect0x7/output/profile/profile-3d-light.svg">
